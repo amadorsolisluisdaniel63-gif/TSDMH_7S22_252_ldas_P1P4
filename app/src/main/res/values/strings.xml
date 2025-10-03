@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TSDMH_7S22_252_ldas_P1P4</string>
+    <string name="p1t1">Practica de saludo</string>
+    <string name="p1lbl1">ingresa tu nombre</string>
+    <string name="p1btn10">Saluda!!!!!!!</string>
+    <string name="p1h1">Aqui tu nombre</string>
+    <string name="p2t1">Pantalla de saludo</string>
+    <string name="p1btn2">Suma</string>
+    <string name="p1btn3">Resta</string>
+    <string name="p1btn4">Division</string>
+    <string name="p1btn5">Multiplicacion</string>
+    <string name="p1btn6">Raiz</string>
+    <string name="p1btn7">Exponente</string>
+
+</resources>
